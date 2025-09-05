@@ -22,7 +22,6 @@ Blue Marble enhances your Wplace.live experience with advanced template overlays
 - Click anywhere on canvas to capture exact tile and pixel positions
 - Automatic coordinate input for perfect template placement
 - Copy-paste coordinate support for team coordination
-- You can also  and then put it as a wplace template.
 - You can also [translate Morse code](https://morse-coder.com) and insert it directly into your Wplace template.
 
 ### 🎯 Advanced Tools
